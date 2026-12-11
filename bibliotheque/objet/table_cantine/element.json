@@ -1,0 +1,42 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "table_cantine",
+ "type": "objet",
+ "nom": "Table de cantine",
+ "description": "Table de cantine avec ses bancs fixés.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "cantine"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "formica",
+   "metal"
+  ],
+  "usage": [
+   "mobilier"
+  ]
+ },
+ "image": "image.png",
+ "taille": [
+  2,
+  1
+ ],
+ "pose": "sol",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-10"
+ }
+}

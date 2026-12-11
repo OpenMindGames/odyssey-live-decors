@@ -1,0 +1,43 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "bureau",
+ "type": "objet",
+ "nom": "Bureau du prof",
+ "description": "Grand bureau de professeur en bois, tiroirs côté chaise ; on peut le fouiller.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "classe"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "bois"
+  ],
+  "usage": [
+   "mobilier",
+   "cachette"
+  ]
+ },
+ "image": "image.png",
+ "taille": [
+  2,
+  1
+ ],
+ "pose": "sol",
+ "fouillable": true,
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-10"
+ }
+}

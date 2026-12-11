@@ -1,0 +1,43 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "tapis",
+ "type": "objet",
+ "nom": "Tapis d'entrée",
+ "description": "Grand tapis d'entrée de 3 × 3 cases ; on peut marcher dessus.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "couloir",
+   "entree"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "tissu"
+  ],
+  "usage": [
+   "sol",
+   "franchissable"
+  ]
+ },
+ "image": null,
+ "taille": [
+  3,
+  3
+ ],
+ "pose": "sol",
+ "franchissable": true,
+ "auteur": "Équipe Odyssey Live",
+ "licence": "CC0-1.0",
+ "source": {
+  "outil": "dessin"
+ }
+}

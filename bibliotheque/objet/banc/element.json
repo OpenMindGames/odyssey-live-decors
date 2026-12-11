@@ -1,0 +1,42 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "banc",
+ "type": "objet",
+ "nom": "Banc",
+ "description": "Banc en bois à lattes contre le mur du couloir.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "couloir",
+   "parc"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "bois"
+  ],
+  "usage": [
+   "mobilier"
+  ]
+ },
+ "image": "image.png",
+ "taille": [
+  2,
+  1
+ ],
+ "pose": "mur",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-10"
+ }
+}

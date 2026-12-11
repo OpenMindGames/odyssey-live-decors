@@ -1,0 +1,46 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "plante",
+ "type": "objet",
+ "nom": "Plante verte",
+ "description": "Plante verte en pot, à poser contre un mur ou dans un coin.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "classe",
+   "cdi",
+   "couloir",
+   "cantine",
+   "bureau"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "vegetal",
+   "ceramique"
+  ],
+  "usage": [
+   "decoration"
+  ]
+ },
+ "image": "image.png",
+ "taille": [
+  1,
+  1
+ ],
+ "pose": "mur",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-10"
+ }
+}

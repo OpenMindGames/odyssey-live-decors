@@ -1,0 +1,41 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "type": "sol",
+ "image": "image.png",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "taille": [
+  4,
+  4
+ ],
+ "pose": "sol",
+ "id": "bitume_parking",
+ "nom": "Bitume de parking",
+ "description": "Asphalte sombre et usé avec morceaux de lignes de stationnement peintes. Texture qui se répète toutes les 4 cases, vue de dessus.",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-11"
+ },
+ "tags": {
+  "epoque": [
+   "annees-80",
+   "contemporain"
+  ],
+  "lieu": [
+   "parking",
+   "rue",
+   "exterieur"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "bitume"
+  ],
+  "usage": [
+   "sol"
+  ]
+ }
+}

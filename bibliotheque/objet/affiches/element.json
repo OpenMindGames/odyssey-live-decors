@@ -1,0 +1,43 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "affiches",
+ "type": "objet",
+ "nom": "Panneau d'affichage",
+ "description": "Panneau d'affichage en liège couvert d'affiches et de petites annonces.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "couloir",
+   "classe"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "liege",
+   "papier"
+  ],
+  "usage": [
+   "mur",
+   "indice"
+  ]
+ },
+ "image": null,
+ "taille": [
+  2,
+  1
+ ],
+ "pose": "mur",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "CC0-1.0",
+ "source": {
+  "outil": "dessin"
+ }
+}

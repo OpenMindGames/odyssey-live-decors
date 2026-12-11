@@ -1,0 +1,42 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "comptoir",
+ "type": "objet",
+ "nom": "Comptoir du self",
+ "description": "Comptoir du self de 6 cases avec ses bacs de plats.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "cantine"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "metal",
+   "inox"
+  ],
+  "usage": [
+   "mobilier"
+  ]
+ },
+ "image": "image.png",
+ "taille": [
+  6,
+  1
+ ],
+ "pose": "mur",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-10"
+ }
+}

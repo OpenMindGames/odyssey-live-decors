@@ -1,0 +1,42 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "type": "sol",
+ "image": "image.png",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "taille": [
+  4,
+  4
+ ],
+ "pose": "sol",
+ "id": "paves_mouilles",
+ "nom": "Pavés mouillés",
+ "description": "Pavés de pierre luisants de pluie, pour une place de ville la nuit. Texture qui se répète toutes les 4 cases, vue de dessus.",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-11"
+ },
+ "tags": {
+  "epoque": [
+   "annees-50",
+   "annees-80",
+   "contemporain"
+  ],
+  "lieu": [
+   "place",
+   "rue",
+   "exterieur"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "pierre"
+  ],
+  "usage": [
+   "sol"
+  ]
+ }
+}

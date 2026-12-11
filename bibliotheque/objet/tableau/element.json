@@ -1,0 +1,42 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "tableau",
+ "type": "objet",
+ "nom": "Tableau noir",
+ "description": "Tableau noir à craie fixé au mur, avec son rebord à craies.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "classe",
+   "labo"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "ardoise"
+  ],
+  "usage": [
+   "mur",
+   "indice"
+  ]
+ },
+ "image": null,
+ "taille": [
+  5,
+  1
+ ],
+ "pose": "mur",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "CC0-1.0",
+ "source": {
+  "outil": "dessin"
+ }
+}

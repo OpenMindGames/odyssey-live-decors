@@ -1,0 +1,45 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "poubelle",
+ "type": "objet",
+ "nom": "Poubelle",
+ "description": "Poubelle métallique ; on peut la fouiller (on y trouve parfois des choses).",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "couloir",
+   "cantine",
+   "rue"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "metal"
+  ],
+  "usage": [
+   "mobilier",
+   "cachette"
+  ]
+ },
+ "image": "image.png",
+ "taille": [
+  1,
+  1
+ ],
+ "pose": "mur",
+ "fouillable": true,
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-10"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "paillasse",
+ "type": "objet",
+ "nom": "Paillasse de chimie",
+ "description": "Paillasse de laboratoire de chimie, plan carrelé, éviers et fioles ; on peut la fouiller.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "labo"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "carrelage",
+   "verre"
+  ],
+  "usage": [
+   "mobilier",
+   "cachette"
+  ]
+ },
+ "image": "image.png",
+ "taille": [
+  2,
+  1
+ ],
+ "pose": "sol",
+ "fouillable": true,
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-10"
+ }
+}

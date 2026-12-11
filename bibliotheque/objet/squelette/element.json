@@ -1,0 +1,40 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "squelette",
+ "type": "objet",
+ "nom": "Squelette de démonstration",
+ "description": "Squelette de démonstration sur pied, contre le mur du labo (dessiné par le jeu, pas encore d'image).",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "labo"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "os"
+  ],
+  "usage": [
+   "decoration"
+  ]
+ },
+ "image": null,
+ "taille": [
+  1,
+  1
+ ],
+ "pose": "mur",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "CC0-1.0",
+ "source": {
+  "outil": "dessin"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "id": "etagere",
+ "type": "objet",
+ "nom": "Étagère de livres",
+ "description": "Étagère murale chargée de livres de toutes les couleurs ; on peut la fouiller.",
+ "tags": {
+  "epoque": [
+   "contemporain",
+   "annees-80",
+   "annees-50"
+  ],
+  "lieu": [
+   "lycee",
+   "cdi",
+   "bibliotheque"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "bois",
+   "papier"
+  ],
+  "usage": [
+   "mobilier",
+   "cachette"
+  ]
+ },
+ "image": "image.png",
+ "taille": [
+  3,
+  1
+ ],
+ "pose": "mur",
+ "fouillable": true,
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-10"
+ }
+}

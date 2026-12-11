@@ -1,0 +1,43 @@
+{
+ "format": "odyssey-decor",
+ "version": 1,
+ "type": "objet",
+ "image": "image.png",
+ "auteur": "Équipe Odyssey Live",
+ "licence": "genere-ia",
+ "pose": "sol",
+ "source": {
+  "outil": "gemini",
+  "date": "2026-12-11",
+  "prompt": "Sprite sheet of 5 separate game props for a top-down tabletop RPG map, seen from directly above (slight 3/4 top-down view), hand-painted illustrated style with soft shading and clean dark outlines, warm night lighting, solid flat magenta background: white 1980s box delivery truck with rear doors wide open, bluish light and smoke; dark 1980s European-style minibus; small photo kiosk booth with yellow roof; illuminated mall entrance sign with two stylized pine trees; three abandoned shopping carts. Original designs, no logos, no text."
+ },
+ "id": "stand_photo",
+ "nom": "Kiosque photo de parking",
+ "description": "Petit kiosque de développement photo au toit jaune, posé au milieu d'un parking.",
+ "taille": [
+  2,
+  2
+ ],
+ "tags": {
+  "epoque": [
+   "annees-80"
+  ],
+  "lieu": [
+   "parking",
+   "exterieur"
+  ],
+  "style": [
+   "realiste",
+   "vue-de-dessus"
+  ],
+  "matiere": [
+   "bois",
+   "metal",
+   "verre"
+  ],
+  "usage": [
+   "batiment",
+   "obstacle"
+  ]
+ }
+}
